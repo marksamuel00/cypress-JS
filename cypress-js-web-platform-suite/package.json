@@ -1,0 +1,14 @@
+{
+  "name": "cypress-js-web-platform-suite",
+  "version": "1.0.0",
+  "description": "Cypress E2E test suite demonstrating web platform testing patterns",
+  "scripts": {
+    "cy:open": "cypress open",
+    "cy:run": "cypress run",
+    "cy:run:headed": "cypress run --headed",
+    "cy:run:chrome": "cypress run --browser chrome"
+  },
+  "devDependencies": {
+    "cypress": "^13.6.0"
+  }
+}
